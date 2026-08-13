@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>My Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav>
+
+        <div class="logo">
+            My Portfolio
+        </div>
+
+        <div class="nav-links">
+
+            <a href="#home">Home</a>
+
+            <a href="#about">About</a>
+
+            <a href="#skills">Skills</a>
+
+            <a href="#projects">Projects</a>
+
+            <a href="#contact">Contact</a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- HOME -->
+
+    <section id="home" class="hero">
+
+        <div class="hero-text">
+
+            <p class="hello">
+                Hello, I'm
+            </p>
+
+            <h1>
+                Prasanna Reddy
+            </h1>
+
+            <h2>
+                B.Tech Student & Web Developer
+            </h2>
+
+            <p>
+                I am interested in web development,
+                programming and building useful
+                software projects.
+            </p>
+
+            <div class="buttons">
+
+                <a href="#projects" class="btn">
+                    View Projects
+                </a>
+
+                <a href="#contact" class="btn second">
+                    Contact Me
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="profile-card">
+
+            <div class="profile-circle">
+                👨‍💻
+            </div>
+
+            <h2>
+                Web Developer
+            </h2>
+
+            <p>
+                HTML • CSS • JavaScript
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT -->
+
+    <section id="about">
+
+        <h2 class="title">
+            About Me
+        </h2>
+
+        <div class="about-box">
+
+            <div>
+
+                <h3>
+                    Who am I?
+                </h3>
+
+                <p>
+                    I am a B.Tech student who enjoys
+                    learning programming and developing
+                    creative projects.
+                </p>
+
+                <p>
+                    I am currently improving my skills
+                    in web development, Java, databases
+                    and software development.
+                </p>
+
+            </div>
+
+            <div class="info">
+
+                <p>
+                    <b>Education:</b>
+                    B.Tech
+                </p>
+
+                <p>
+                    <b>Role:</b>
+                    Student
+                </p>
+
+                <p>
+                    <b>Interest:</b>
+                    Web Development
+                </p>
+
+                <p>
+                    <b>Location:</b>
+                    India
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SKILLS -->
+
+    <section id="skills">
+
+        <h2 class="title">
+            My Skills
+        </h2>
+
+        <div class="skills-container">
+
+
+            <div class="skill">
+
+                <span>HTML</span>
+
+                <div class="bar">
+                    <div class="html"></div>
+                </div>
+
+            </div>
+
+
+            <div class="skill">
+
+                <span>CSS</span>
+
+                <div class="bar">
+                    <div class="css"></div>
+                </div>
+
+            </div>
+
+
+            <div class="skill">
+
+                <span>JavaScript</span>
+
+                <div class="bar">
+                    <div class="javascript"></div>
+                </div>
+
+            </div>
+
+
+            <div class="skill">
+
+                <span>Java</span>
+
+                <div class="bar">
+                    <div class="java"></div>
+                </div>
+
+            </div>
+
+
+            <div class="skill">
+
+                <span>SQL</span>
+
+                <div class="bar">
+                    <div class="sql"></div>
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECTS -->
+
+    <section id="projects">
+
+        <h2 class="title">
+            My Projects
+        </h2>
+
+        <div class="project-container">
+
+
+            <div class="project">
+
+                <div class="project-icon">
+                    📚
+                </div>
+
+                <h3>
+                    Library Management System
+                </h3>
+
+                <p>
+                    A system for managing books,
+                    users, borrowing and returning
+                    library resources.
+                </p>
+
+                <span class="tag">
+                    HTML • CSS • JavaScript
+                </span>
+
+            </div>
+
+
+            <div class="project">
+
+                <div class="project-icon">
+                    🏥
+                </div>
+
+                <h3>
+                    Healthcare Management System
+                </h3>
+
+                <p>
+                    A web-based system for managing
+                    patient information and healthcare
+                    records.
+                </p>
+
+                <span class="tag">
+                    Web Development
+                </span>
+
+            </div>
+
+
+            <div class="project">
+
+                <div class="project-icon">
+                    🤖
+                </div>
+
+                <h3>
+                    Weather Prediction
+                </h3>
+
+                <p>
+                    A machine learning project that
+                    predicts temperature using weather
+                    information.
+                </p>
+
+                <span class="tag">
+                    Python • Machine Learning
+                </span>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+
+    <section id="contact">
+
+        <h2 class="title">
+            Contact Me
+        </h2>
+
+        <div class="contact-box">
+
+            <p>
+                Have a project idea or want to
+                connect with me?
+            </p>
+
+
+            <form onsubmit="sendMessage(event)">
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Your Name"
+                    required
+                >
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Your Email"
+                    required
+                >
+
+                <textarea
+                    id="message"
+                    placeholder="Your Message"
+                    required>
+                </textarea>
+
+                <button type="submit">
+                    Send Message
+                </button>
+
+            </form>
+
+            <p id="messageStatus"></p>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 Prasanna Reddy | My Portfolio
+        </p>
+
+    </footer>
+
+
+    <!-- DARK MODE -->
+
+    <button
+        id="themeButton"
+        onclick="toggleTheme()">
+
+        🌙
+
+    </button>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
